@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "gliiif"
+version = "0.1.0"
+description = "Extract glyphs from IIIF manifests using ALTO XML OCR data"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+gliiif = "gliiif.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["gliiif*"]
